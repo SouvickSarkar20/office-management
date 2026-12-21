@@ -1,0 +1,2 @@
+// Attendance feature skeleton
+export {};

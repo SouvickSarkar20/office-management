@@ -1,0 +1,2 @@
+// Customers feature skeleton
+export {};

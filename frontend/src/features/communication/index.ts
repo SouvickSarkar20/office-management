@@ -1,0 +1,2 @@
+// Communication feature skeleton
+export {};

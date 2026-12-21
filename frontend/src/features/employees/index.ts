@@ -1,0 +1,2 @@
+// Employees feature skeleton
+export {};
